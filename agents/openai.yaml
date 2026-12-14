@@ -1,0 +1,4 @@
+interface:
+  display_name: "Argumentative Progression"
+  short_description: "Plan, write, and review how a paper builds its argument"
+  default_prompt: "Use $argumentative-progression to trace this paper’s main argument, identify what follows from the evidence, and distinguish missing explanations from claims that need more support."
