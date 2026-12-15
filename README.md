@@ -43,11 +43,17 @@ git clone https://github.com/kosh7707/argumentative-progression.git "$HOME/.agen
 git clone https://github.com/kosh7707/argumentative-progression.git "$HOME/.claude/skills/argumentative-progression"
 ```
 
+**[Antigravity](https://antigravity.google/docs/skills)**
+
+```sh
+git clone https://github.com/kosh7707/argumentative-progression.git "$HOME/.gemini/config/skills/argumentative-progression"
+```
+
 For a manual installation, place [SKILL.md](SKILL.md) and the entire [references](references/) directory together in a folder called `argumentative-progression`. The skill consists of Markdown instructions. It requires no separate runtime or API key.
 
 ## Try it
 
-Start a new session in your manuscript directory. Use `$argumentative-progression` in Codex or `/argumentative-progression` in Claude Code. Replace the file names below with your own, or paste an excerpt.
+Start a new session in your manuscript directory. Use `$argumentative-progression` in Codex, or `/argumentative-progression` in Claude Code and Antigravity. Replace the file names below with your own, or paste an excerpt.
 
 ```text
 $argumentative-progression Review introduction.tex and results.tex for a
