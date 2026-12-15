@@ -6,7 +6,7 @@ description: >-
 
 # Argumentative Progression
 
-Ask what the reader can now reasonably conclude and where that judgment matters. Find the strongest answer the material supports. Allocate attention according to each item's role in establishing, qualifying, or challenging that answer.
+Ask what the reader can now reasonably conclude and where that judgment matters. For a chosen question, find the strongest answer the material supports. Allocate attention according to each item's role in establishing, qualifying, or challenging that answer.
 
 ## Select the work
 
@@ -15,7 +15,7 @@ Read [the contrast cases](references/contrasts.md) before making judgments. Then
 | Request | Guide and deliverable |
 |---|---|
 | Discover what the evidence implies | Apply the procedure below. Give the most informative inference, its basis, and its limits. |
-| Plan a paper, select claims, or reorganize material | Use [Design](references/design.md). Produce a question-driven outline with decisions about emphasis and placement. |
+| Plan a paper, select claims, or reorganize material | Use [Design](references/design.md). Compare candidate claims when the central claim is open; produce a question-driven outline with emphasis and placement decisions when outlining or reorganizing. |
 | Draft from notes or write a new section | Use [Design](references/design.md) and [Writing](references/writing.md). Deliver the requested prose. |
 | Diagnose a draft or review its flow | Use [Review](references/review.md). Give prioritized findings and minimal repairs. Preserve the source. |
 | Revise existing prose | Use [Review](references/review.md) and [Writing](references/writing.md). Add [Design](references/design.md) for structural revisions. Deliver the revised text first. |

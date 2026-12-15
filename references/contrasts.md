@@ -55,7 +55,7 @@ An introduction asks why residents stopped using a service. The study interviews
 
 ## 10. The same material can deserve different prominence
 
-In a study of how interviewees describe trust, report how disagreements in coding were resolved and whether competing readings would change the theme. A long history of codebook revisions may fit in supplementary material. If the paper instead argues that a coding rule systematically erases dissent, those revisions and disputed excerpts may be central evidence. Decide by the claim at stake.
+In a study of how interviewees describe trust, report how disagreements in coding were resolved and whether competing readings would change the theme. A long history of codebook revisions may fit in supplementary material. If the paper instead argues that a coding rule systematically erases dissent, those revisions and disputed excerpts may be central evidence. Decide by the claim at stake. When the author has not chosen between such claims, compare what each requires before subordinating either one.
 
 ## 11. Scope boundary versus hedging
 

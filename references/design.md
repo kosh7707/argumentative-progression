@@ -2,10 +2,11 @@
 
 ## Choose the question and the answer
 
-1. State the decision, uncertainty, or dispute that gives the question its stakes. Identify what a reader could reasonably believe before reading the paper.
-2. Write the most specific answer the evidence permits. Compare it with the intended claim. If they differ, preserve the actual motivation and narrow the answer. Identify any remaining question. Keep exploratory findings distinct from predictions.
-3. Work backward from each part of that answer. Ask what would convince a skeptical reader, what alternative would survive, and which observation, definition, or proof resolves it. Check the actual material in the opposite direction. If no result exists, design the comparison and decision criterion, leaving the outcome open.
-4. Choose which discoveries belong in the paper. Keep necessary steps and material qualifications near the claims they affect. Include a supporting result when it resolves a distinct objection. Put replication detail where readers can find it. Give an independent contribution its own question if it earns one. Otherwise move or omit it. Preserve adverse and null results that change the answer.
+1. Distinguish a topic or activity from a question with stakes. State the decision, uncertainty, or dispute at issue and what a reader could reasonably believe before reading the paper.
+2. If the governing question or claim is unsettled and the supplied scope grounds distinct framings that change which evidence or comparison is central, do not choose one silently. Compare the viable claims by the prior belief each challenges, what the material already establishes versus what evidence, proof, or test each still needs, and what moves to a supporting role or supplement. When an outline or draft was requested, carry forward the best-supported framing or most direct planned test after that brief comparison; otherwise leave the choice open without adding an unrequested outline.
+3. For the chosen question, write the most specific answer the material permits, or leave the outcome open if untested. Compare it with the intended claim. If they differ, preserve the actual motivation and narrow the answer. Identify any remaining question. Keep exploratory findings distinct from predictions.
+4. Work backward from each part of that answer. Ask what would convince a skeptical reader, what alternative would survive, and which observation, definition, or proof resolves it. Check the actual material in the opposite direction. If no result exists, design the comparison and decision criterion, leaving the outcome open.
+5. Choose which discoveries belong in the paper. Keep necessary steps and material qualifications near the claims they affect. Include a supporting result when it resolves a distinct objection. Put replication detail where readers can find it. Give an independent contribution its own question if it earns one. Otherwise move or omit it. Preserve adverse and null results that change the answer.
 
 ## Decide what earns space before assigning headings
 
