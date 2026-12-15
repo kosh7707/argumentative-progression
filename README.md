@@ -49,11 +49,13 @@ git clone https://github.com/kosh7707/argumentative-progression.git "$HOME/.clau
 git clone https://github.com/kosh7707/argumentative-progression.git "$HOME/.gemini/config/skills/argumentative-progression"
 ```
 
+Antigravity App and CLI also load skills from `$HOME/.agents/skills`; use `$HOME/.gemini/config/skills` if you use Antigravity IDE or want an Antigravity-only install.
+
 For a manual installation, place [SKILL.md](SKILL.md) and the entire [references](references/) directory together in a folder called `argumentative-progression`. The skill consists of Markdown instructions. It requires no separate runtime or API key.
 
 ## Try it
 
-Start a new session in your manuscript directory. Use `$argumentative-progression` in Codex, or `/argumentative-progression` in Claude Code and Antigravity. Replace the file names below with your own, or paste an excerpt.
+Start a new session in your manuscript directory. Use `$argumentative-progression` in Codex, `/argumentative-progression` in Claude Code or the Antigravity app and CLI, or name the skill in your prompt. Replace the file names below with your own, or paste an excerpt.
 
 ```text
 $argumentative-progression Review introduction.tex and results.tex for a
@@ -68,7 +70,7 @@ Leave the files unchanged.
 | [Writing](references/writing.md) | Draft two paragraphs that explain how the result changes the reader’s interpretation. Preserve the limitations and citation keys. |
 | [Review](references/review.md) | Compare the question in the introduction with the answer in the conclusion. Separate missing explanations, missing evidence, and misplaced emphasis. |
 
-You can ask for feedback in one language and manuscript prose in another. The [ten contrast cases](references/contrasts.md) illustrate decisions across empirical, mathematical, and qualitative work.
+You can ask for feedback in one language and manuscript prose in another. The [contrast cases](references/contrasts.md) illustrate decisions across empirical, mathematical, and qualitative work.
 
 ## How it works
 

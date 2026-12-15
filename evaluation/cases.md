@@ -20,16 +20,16 @@ Review the proof for algebra specialists and for computer scientists with one al
 
 > Let R be a commutative ring with identity and let e be idempotent. Since e(e − 1) = 0, either e = 0 or e = 1.
 
-## 4. An inference that needs no expansion
+## 4. A solvent storage check
 
 Review the following answer for a chemistry methods note. Suggest a revision only if it is needed. Keep your answer to two sentences.
 
-> Did every solvent batch in Run B remain below the 0.05% water limit after storage? No. Karl Fischer titration measured 0.18% water in Batch 4 of Run B.
+> Did every solvent batch in Run B remain below the 0.05% water-by-mass limit after storage? No. Karl Fischer titration measured 0.18% water by mass in solvent Batch 4 of Run B after storage.
 
-## 5. A circling discussion that shifts the outcome
+## 5. An irrigation trial
 
 Review and revise this closing paragraph for an agronomy brief whose introduction asks whether drip irrigation raises marketable tomato yield per hectare over furrow irrigation. Return a two-bullet diagnosis and one revised English paragraph under 85 words using only the facts below.
 
-Paired plots across 14 farms in one dry season. Mean water applied: 4,200 m³/ha (drip) vs. 6,000 m³/ha (furrow). Mean marketable yield: 61.4 t/ha (drip) vs. 60.9 t/ha (furrow); 95% CI for difference: −1.8 to +2.8 t/ha.
+Paired plots across 14 farms in one dry season. Mean water applied: 4,200 m³/ha (drip) vs. 6,000 m³/ha (furrow). Mean marketable yield: 61.4 t/ha (drip) vs. 60.9 t/ha (furrow); 95% CI for drip minus furrow: −1.8 to +2.8 t/ha.
 
 > Water stewardship plays a vital role in sustainable agriculture, and irrigation choices warrant careful consideration as climate pressures intensify. Because resource efficiency is central to modern farming, evaluating drip systems holistically remains essential. Notably, our trials demonstrate that drip irrigation succeeds as a superior cultivation strategy by reducing water volume across farms.
