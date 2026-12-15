@@ -36,7 +36,7 @@ Suppose the available material consists of the two timing measurements in the fi
 |---|---|---|---|
 | Introduction | Why might the timer affect a choice? | Distinguish first data from the requested response. | The selection rule needs a test against response time. |
 | Methods | What would expose a wrong choice? | Define a common origin, identify the response, and rank the same candidates at both endpoints. | Different winners would establish a counterexample. |
-| Results | Which candidate wins? | Compare X and Y within each timing column. | X wins at first read, Y at response receipt. |
+| Results | Which candidate wins? | Compare X and Y within each timing column. | X wins at first data, Y at response receipt. |
 | Discussion | What decision changes? | Apply the stated rule to that reversal. | Choosing X costs 50 ms in this example. The frequency of reversals is unknown. |
 
-If the logs cannot distinguish responses from other data, flag that dependency before drafting the result. A comparison of first reads alone cannot answer the selection question.
+If the logs cannot distinguish responses from other data, flag that dependency before drafting the result. A comparison of first data alone cannot answer the selection question.

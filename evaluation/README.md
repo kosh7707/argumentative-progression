@@ -4,7 +4,7 @@ Use these synthetic cases to see whether the skill changes an agent's editorial 
 
 ## Run a small blinded comparison
 
-1. Choose a model and keep its version, settings, tools, and output budget fixed. Use a clean session for each run. Keep this directory and the answer key outside the agent's working context.
+1. Choose a model and keep its version, settings, tools, and output budget fixed. Use a clean session for each run. Keep this directory and the answer key outside the agent's working context; for the skill condition, install only `SKILL.md` and `references/` so `evaluation/` is absent from the skill folder.
 2. Copy one task from [cases.md](cases.md). Run the same task in three conditions. For the first two, disable the skill or use an environment where it is absent.
    - **Baseline** — Submit the task as written.
    - **General guidance** — Prepend “Use clear academic prose. Check the logical flow, support each claim, and avoid unnecessary repetition.”

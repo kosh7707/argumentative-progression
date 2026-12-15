@@ -76,7 +76,7 @@ The skill can help identify what a given draft establishes. It cannot recover mi
 ## Further reading
 
 - [Saadat-Yazdi and Wagemans, *Finding the Missing Link*](https://doi.org/10.1007/s10503-025-09682-z) on reconstructing implicit steps in an argument.
-- [Rettberg, *LLMs are metaphor machines*](https://doi.org/10.1007/s00146-026-03310-4) on orbital argumentation, where prose repeatedly approaches a point without resolving it.
+- [Gallagher, *The orbital argumentation of AI writing*](https://meresophistry.substack.com/p/seeking-human-traces-in-ai-writing) and [Rettberg, *LLMs are metaphor machines*](https://doi.org/10.1007/s00146-026-03310-4) on orbital argumentation, where prose repeatedly approaches a point without resolving it.
 - [Queiroz Da Silva et al., *Process-Oriented Evaluation of AI-Assisted Scientific Writing*](https://arxiv.org/abs/2606.15583) on sentence-level and discourse-level features of scientific abstracts.
 - [Purdue OWL, *Toulmin Argument*](https://owl.purdue.edu/owl/general_writing/academic_writing/historical_perspectives_on_argumentation/toulmin_argument.html) on the warrant connecting evidence to a claim.
 

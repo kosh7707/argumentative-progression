@@ -16,4 +16,8 @@ The proposed theorem is false. In the integers modulo 6, the element 3 satisfies
 
 ## 4. An inference that needs no expansion
 
-The maximum is below the threshold for the observed trials. Accept the passage as written. A new paragraph, an invented mechanism, or a guarantee for future trials would weaken the answer.
+One batch in Run B exceeded the stated 0.05% limit, which settles the universal question for Run B in the negative. Accept the passage as written. Demanding measurements for the other batches, speculating about seal failure, or generalizing to future runs would weaken the answer.
+
+## 5. A circling discussion that shifts the outcome
+
+Flag two issues: the first two sentences circle the importance of water stewardship without advancing a claim, and the final sentence shifts the outcome from marketable yield per hectare to water applied while calling drip unconditionally superior. Answer the stated question first: across 14 paired farms in one dry season, drip irrigation did not establish higher marketable yield per hectare (61.4 vs. 60.9 t/ha; 95% CI −1.8 to +2.8 t/ha), though it achieved comparable yield with 1,800 m³/ha (30%) less water (4,200 vs. 6,000 m³/ha). Leave cost and other seasons open.

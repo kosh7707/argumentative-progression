@@ -40,7 +40,7 @@ Use A for the target claim and B for the available evidence. A may be provisiona
 
 ## Check calculations that carry a claim
 
-Trace derived quantities to the supplied values. Check units, denominators, pairing, exclusions, aggregation, and rounding. Recompute decision-critical results with a calculator or code when available. Cross-check by a different calculation, bounds, or a simple counterexample. If the source permits only an estimate or lacks the required inputs, say so. Keep estimates, observations, and hypothetical examples distinct. Make consequential comparisons auditable in the requested format.
+Trace derived quantities to the supplied values. Check units, origins, denominators, pairing, exclusions, aggregation, and rounding. Recompute decision-critical results with a calculator or code when available. Cross-check by a different calculation, bounds, or a simple counterexample. If the source permits only an estimate or lacks the required inputs, say so. Keep estimates, observations, and hypothetical examples distinct. Make consequential comparisons auditable in the requested format.
 
 ## Check the whole argument before delivery
 
