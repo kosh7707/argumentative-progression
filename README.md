@@ -20,7 +20,7 @@ Invoke `$argumentative-progression` in Codex, `/argumentative-progression` in Cl
 - **Check whether a draft's argument holds up** — *"Review `introduction.tex` and `discussion.tex` for an adjacent-field researcher. Separate missing explanations from claims that need new evidence."*
 - **Plan an argument from raw notes or tables** — *"Given these notes and tables, outline the strongest claim the evidence supports and mark what can move to an appendix."*
 
-You can request feedback in one language (for example, Korean) while keeping manuscript prose in another.
+You can request feedback in one language (for example, Korean) while keeping manuscript prose in another. For reviews or major reframings, run the skill in a fresh session (or an isolated subagent) on the saved files so earlier ideas from a long drafting thread do not anchor the judgment.
 
 ## Install
 
