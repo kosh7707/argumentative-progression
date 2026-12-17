@@ -6,7 +6,7 @@
 - If several passages produce the same judgment, check whether they change confidence, scope, or interpretation. Combine those that add no such value. When two lines of evidence are independent, name the distinct uncertainty each resolves and explain their joint implication where they meet.
 - Begin with a recognizable subject or a specific unresolved question. Use a stable name for each construct. When the unit of comparison changes, name the change. A shift from time within one system to rank across systems often needs one explicit sentence.
 - Put the observation close to the interpretation it supports. State an intermediate conclusion where a reader first needs it. Explain the warrant only if the intended reader needs it or its applicability is contested. Let the evidence carry obvious inferences.
-- End at the strongest defensible implication. Bound a claim by naming its conditions and sample rather than hedging observed results or deterministic consequences, and cut concessions that leave those boundaries unchanged. Remove generic significance claims and redundant summaries. Use a transition only when it names a real relation. Keep limits close to claims they qualify.
+- End at the strongest defensible implication. Name the sample, conditions, or assumptions that affect what readers can conclude. State observed results and deterministic consequences directly. Cut concessions that leave the scope unchanged. Remove generic significance claims and redundant summaries. Use a transition only when it names a real relation. Keep limits close to claims they qualify.
 
 ## Adapt to the section
 

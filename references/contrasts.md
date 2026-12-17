@@ -41,7 +41,7 @@ A screening study asks whether a change reduces false alarms while preserving se
 
 ## 7. An open question can be deliberate
 
-An introduction asks why waiting times remained high and promises to analyze queues later. Check the promised analysis before flagging an omission. An excerpt ending at the introduction leaves the answer unassessed. If the full paper offers only co-movement between queue length and waiting time, a causal interpretation has an evidence gap.
+An introduction asks why waiting times remained high. “To isolate the effect of queue length, we compare shifts” states the aim of the comparison. Check the promised analysis before flagging an omission. An excerpt ending here leaves open whether the comparison succeeds. If the full paper offers only co-movement between queue length and waiting time, a causal interpretation has an evidence gap.
 
 ## 8. The reader changes the explanation, not the evidence
 
@@ -61,4 +61,6 @@ In a study of how interviewees describe trust, report how disagreements in codin
 
 **Hedged.** “Even in lossless trials, the check may add latency, though other settings could differ.” Readers cannot tell whether the added latency was directly measured, why a lossless overhead would be unexpected, or which settings remain untested.
 
-**Bounded.** “Across 100 lossless trials, the check added 0.4 ms. Lossy paths were not tested.” State observed results and deterministic consequences directly within their conditions. Reserve uncertainty for untested conditions or inconclusive estimates.
+**Bounded.** “Across 100 lossless trials, the check added 0.4 ms. Lossy paths were not tested.” State observed results and deterministic consequences directly within their conditions. Preserve uncertainty about untested conditions and inconclusive estimates.
+
+**Usual case.** A timetable lists departures ten minutes apart Monday through Saturday and twenty minutes apart on Sundays. “Departures are generally scheduled ten minutes apart” suffices to motivate a study of long waits. Counting every twenty-minute gap as a cancellation would misclassify regular Sunday service. Check which scheduled trips ran.
